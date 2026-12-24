@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0509-fibonacci-number) |
@@ -451,4 +452,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0547-number-of-provinces) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rajesh95561-collab/LeetProblem/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
